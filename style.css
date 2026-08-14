@@ -1,0 +1,17 @@
+/* ===== COLORS: Teal #2A9D8F, Orange #E76F51 ===== */
+body { font-family: Arial, sans-serif; margin: 0; line-height: 1.6; }
+.container { width: 90%; max-width: 1100px; margin: auto; padding: 20px; }
+
+/* NAVBAR */
+.navbar { background: #2A9D8F; color: white; padding: 1rem 0; position: sticky; top: 0; }
+.nav-links a { color: white; text-decoration: none; margin: 0 15px; }
+.nav-links a.active { border-bottom: 2px solid #E76F51; }
+
+/* HERO */
+.hero { background: #E76F51; color: white; text-align: center; padding: 60px 20px; }
+.btn { background: #2A9D8F; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; }
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .nav-links { display: block; text-align: center; }
+}
